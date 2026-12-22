@@ -1,0 +1,29 @@
+# Build outputs & packaged mods (may contain original game bytecode)
+dist/
+*.pak
+*.ucas
+*.utoc
+*.zip
+*.luac
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Secrets & local config
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+crypto*.json
+keys*.json
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
